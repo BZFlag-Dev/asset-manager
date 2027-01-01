@@ -32,14 +32,19 @@
     },
     "scripts": {
         "post-update-cmd": [
-            "php -r \"@mkdir('public/css');\"",
             "php -r \"copy('vendor/twbs/bootstrap/dist/css/bootstrap.min.css', 'public/css/bootstrap.min.css');\"",
             "php -r \"copy('vendor/twbs/bootstrap/dist/css/bootstrap.min.css.map', 'public/css/bootstrap.min.css.map');\""
         ],
         "post-install-cmd": [
-            "php -r \"@mkdir('public/css');\"",
             "php -r \"copy('vendor/twbs/bootstrap/dist/css/bootstrap.min.css', 'public/css/bootstrap.min.css');\"",
             "php -r \"copy('vendor/twbs/bootstrap/dist/css/bootstrap.min.css.map', 'public/css/bootstrap.min.css.map');\""
         ]
+    },
+    "config": {
+        "policy": {
+            "cooldown": {
+                "period": "3 days"
+            }
+        }
     }
 }

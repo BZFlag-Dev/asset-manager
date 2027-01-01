@@ -2,5 +2,12 @@
     "require": {
         "friendsofphp/php-cs-fixer": "^3.21",
         "robmorgan/phinx": "^0.16.11"
+    },
+    "config": {
+        "policy": {
+            "cooldown": {
+                "period": "3 days"
+            }
+        }
     }
 }
